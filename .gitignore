@@ -1,0 +1,21 @@
+# Virtual Environment
+lstm/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+models/*.keras
+models/*.h5
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
